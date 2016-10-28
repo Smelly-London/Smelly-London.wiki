@@ -1,0 +1,19 @@
+**Digital equivalent of post-it notes**
+This is a note of things to do in the code. 
+
+* Note page numbers but discard them from the text. Hits should be tagged with the report's page number as well as the scanned page number.
+
+* Read the whole corpus and search for non-ASCII characters. Use the results to spec out a pre-processor. Other pre-processing things to consider include: keeping track of page numbers; hyphens and split lines; sentences ending on the next page; archaic spellings.
+
+* Collocation with NLTK will be usful.
+NLTK book available online - http://www.nltk.org/book/
+
+**Mapping ideas and resources to consider**
+
+1. The 1745 Roque map used on LocatingLondon, which has a full geocoder/gazetteer available, can be considered.
+2. Perhaps using a modern geocoder for a first pass, then checking manually and setting any locations not matched from the modern coding by using a 19thC georeferenced map.
+3. Check Layers of London and follow their progress.
+4. CARTO
+5. Leaflet
+6. London Street Views 1840 http://crowd.museumoflondon.org.uk/lsv1840/
+7. London Low Life http://www.amdigital.co.uk/m-products/product/london-low-life/detailed-information/
