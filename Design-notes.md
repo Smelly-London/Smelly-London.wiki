@@ -8,7 +8,8 @@ This is a note of things to do in the code.
 * Collocation with NLTK will be usful.
 NLTK book available online - http://www.nltk.org/book/
 
-* SQLite
+* SQLite - an easy to use database. See the documentation on sqlite for usage instructions. To access the database file use Db Browser for Sqlite. Download this from http://sqlitebrowser.org/
+
 
 * Multiprocessing
 
