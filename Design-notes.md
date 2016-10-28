@@ -11,7 +11,7 @@ NLTK book available online - http://www.nltk.org/book/
 * SQLite - an easy to use database. See the documentation on sqlite for usage instructions. To access the database file use Db Browser for Sqlite. Download this from http://sqlitebrowser.org/
 
 
-* Multiprocessing
+* Multiprocessing - The code is CPU intensive and runs much faster on a multicore CPU. To leverage the multiple cores - concurrent.futures library in python was used.
 
 
 **Mapping ideas and resources to consider**
