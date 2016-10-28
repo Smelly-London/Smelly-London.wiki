@@ -8,6 +8,11 @@ This is a note of things to do in the code.
 * Collocation with NLTK will be usful.
 NLTK book available online - http://www.nltk.org/book/
 
+* SQLite
+
+* Multiprocessing
+
+
 **Mapping ideas and resources to consider**
 
 1. The 1745 Roque map used on LocatingLondon, which has a full geocoder/gazetteer available, can be considered.
