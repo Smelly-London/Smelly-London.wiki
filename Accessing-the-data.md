@@ -4,4 +4,7 @@ Everything the project produces is open access and open data. However, if you us
 * Project website: www.londonsmells.co.uk
 * This Github repository
 
+## MOH data
+[The London MOH data](http://wellcomelibrary.org/moh/about-the-reports/using-the-report-data/) is free to download and reuse under a Creative Commons license (CC-BY 4.0).
+
 ## Requirements
