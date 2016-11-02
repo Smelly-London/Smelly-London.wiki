@@ -23,3 +23,5 @@ NLTK book available online - http://www.nltk.org/book/
 5. Leaflet
 6. London Street Views 1840 http://crowd.museumoflondon.org.uk/lsv1840/
 7. London Low Life http://www.amdigital.co.uk/m-products/product/london-low-life/detailed-information/
+8. Historical maps: http://www.visionofbritain.org.uk/maps/index.jsp
+9. GIS of the Ancient Parishes of England and Wales, 1500-1850: http://ckan.data.alpha.jisc.ac.uk/dataset/4828
